@@ -10,6 +10,7 @@
 //! assert_eq!(a.next_u64(), b.next_u64());
 //! ```
 
+pub mod data;
 mod rng;
 
 pub use rng::{fnv1a, Rng};
