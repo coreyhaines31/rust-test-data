@@ -1,0 +1,22 @@
+blood-test-data: bundled word lists
+===================================
+
+The word lists in ../src/data.rs (first names, last names, street names, street
+suffixes, city name parts, company name parts) were written by hand for this
+project by its authors. They were not copied from any faker library, census
+file, or other dataset. They are released under the project's MIT license
+(see ../LICENSE), Copyright (c) 2026 Corey Haines.
+
+Facts encoded from public definitions, not copyrightable lists:
+
+- STATES: the two-letter USPS abbreviations for the 50 US states and the
+  District of Columbia.
+- STREET_SUFFIXES: common USPS street suffix abbreviations (St, Ave, ...).
+- EMAIL_DOMAINS: example.com, example.org and example.net, reserved for
+  documentation by RFC 2606 and RFC 6761.
+
+Generated phone numbers use the 555-0100 through 555-0199 range, which the
+North American Numbering Plan Administrator reserves for fictional use.
+
+City and company names are assembled from generic words. Any match with a
+real place, business, or person is coincidence.
