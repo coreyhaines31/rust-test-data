@@ -5,14 +5,18 @@
 //! network call or reads the clock or system randomness.
 //!
 //! ```
-//! let mut a = testdata::Rng::from_seed("demo");
-//! let mut b = testdata::Rng::from_seed("demo");
-//! assert_eq!(a.next_u64(), b.next_u64());
+//! let mut r = testdata::Rng::from_seed("demo");
+//! assert_eq!(testdata::email(&mut r), "malik.williams@example.com");
 //! ```
 
 pub mod data;
 mod date;
+mod gen;
 mod rng;
 
 pub use date::{date_between, days_in_month, is_leap_year, BadDate, Date};
+pub use gen::{
+    address, city, company, date, email, email_for, first_name, full_name, last_name, people,
+    person, phone, postal_code, state, street, Address, Person, PersonOptions,
+};
 pub use rng::{fnv1a, Rng};
