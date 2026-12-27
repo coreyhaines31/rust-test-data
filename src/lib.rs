@@ -11,6 +11,8 @@
 //! ```
 
 pub mod data;
+mod date;
 mod rng;
 
+pub use date::{date_between, days_in_month, is_leap_year, BadDate, Date};
 pub use rng::{fnv1a, Rng};
