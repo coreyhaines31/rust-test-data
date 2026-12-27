@@ -22,3 +22,8 @@ pub use gen::{
     person, phone, postal_code, state, street, Address, Person, PersonOptions,
 };
 pub use rng::{fnv1a, Rng};
+
+/// Compiles and runs the Rust examples in README.md as doctests.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
