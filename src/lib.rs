@@ -11,10 +11,12 @@
 
 pub mod data;
 mod date;
+mod format;
 mod gen;
 mod rng;
 
 pub use date::{date_between, days_in_month, is_leap_year, BadDate, Date};
+pub use format::{csv_field, json_string, render, BadFormat, Field, Format, Record};
 pub use gen::{
     address, city, company, date, email, email_for, first_name, full_name, last_name, people,
     person, phone, postal_code, state, street, Address, Person, PersonOptions,
