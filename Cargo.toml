@@ -1,0 +1,21 @@
+[package]
+name = "testdata"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Seeded fake test data: names, emails, US-style addresses, phones, companies, dates and person records"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-test-data"
+readme = "README.md"
+keywords = ["fake", "test-data", "fixtures", "seeded", "faker"]
+categories = ["development-tools::testing", "command-line-utilities"]
+
+[lib]
+name = "testdata"
+path = "src/lib.rs"
+
+[[bin]]
+name = "testdata"
+path = "src/main.rs"
+
+[dependencies]
